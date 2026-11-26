@@ -1,0 +1,30 @@
+{
+	"list" :
+	[
+		{
+			"title" : "SCube",
+			"script" : "scube.zay",
+			"dom" : "scube"
+		},
+		{
+			"title" : "TGame",
+			"script" : "tgame.zay",
+			"dom" : "tgame",
+			"is_new" : 1
+		},
+		{
+			"title" : "GRoom",
+			"script" : "groom.zay",
+			"dom" : "groom",
+			"is_new" : 1
+		},
+		{
+			"title" : "Tank",
+			"script" : "tank.zay",
+			"dom" : "tank",
+			"is_new" : 1
+		}
+	],
+	"focus" : -1,
+	"version" : "zayapp_deck_v1"
+}
